@@ -11,7 +11,7 @@ const REGALO_CONFIG = {
   musicaFondoTitulo: "Te amo y más",
   musicaFondoSubtitulo: "El Libro de la Vida",
   musicaFondoArchivo: "te_amo_y_mas.mp3",
-  musicaFondoVolumen: 0.10,
+  musicaFondoVolumen: 0.25,
   musicaFondoSpotifyTrackUrl: "", // opcional: link directo https://open.spotify.com/track/...
   musicaFondoSpotifySearchUrl: "https://open.spotify.com/search/Te%20amo%20y%20m%C3%A1s%20El%20Libro%20de%20la%20Vida",
   musicaFondoYoutubeSearchUrl: "https://www.youtube.com/results?search_query=Te+amo+y+mas+El+Libro+de+la+Vida",
