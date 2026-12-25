@@ -11,7 +11,7 @@ const REGALO_CONFIG = {
   musicaFondoTitulo: "Te amo y más",
   musicaFondoSubtitulo: "El Libro de la Vida",
   musicaFondoArchivo: "te_amo_y_mas.mp3",
-  musicaFondoVolumen: 0.30,
+  musicaFondoVolumen: 0.20,
   musicaFondoSpotifyTrackUrl: "", // opcional: link directo https://open.spotify.com/track/...
   musicaFondoSpotifySearchUrl: "https://open.spotify.com/search/Te%20amo%20y%20m%C3%A1s%20El%20Libro%20de%20la%20Vida",
   musicaFondoYoutubeSearchUrl: "https://www.youtube.com/results?search_query=Te+amo+y+mas+El+Libro+de+la+Vida",
@@ -26,7 +26,7 @@ const REGALO_CONFIG = {
   cartaParrafos: [
     "Mi Baobao:",
     "Si estás leyendo esto es porque sobreviviste al interrogatorio, al cifrado César, al Morse, al rompecabezas extra, a las matemáticas (hasta a una integral omg!) jeje. Gracias por seguirme el juego incluso a distancia.",
-    "Hice este pequeño expediente porque quería devolverte un poquito de lo lindo que fue tu calendario de adviento para mí. [Mi Baobao, apesar de todas dificultades por las que pasamos y estamos pasando, quiero seguir intentando como antes. Sé que yo aun tengo cositas en cuanto confianza pero eso no quita mi cariño por ti jeje, tengo muchas ganas de abrzarte baobei, espero podamos seguir saliendo adelante juntos. Te extraño demshiado y de evrdad michas gracias por todo el esfuerzso que haces por mi eres de lo mejor jeje <3, espero te haya gustado todo esto que hice, hice mi mayor esfuerzo por ti. Esho baobao agradezco haberte conocido siempre me haces reir con tus coshas yyyyy tenemos que scarnos mas fotos babaooooooooo]",
+    "Hice este pequeño expediente porque quería devolverte un poquito de lo lindo que fue tu calendario de adviento para mí. Mi Baobao, apesar de todas dificultades por las que pasamos y estamos pasando, quiero seguir intentando como antes. Sé que yo aun tengo cositas en cuanto confianza pero eso no quita mi cariño por ti jeje, tengo muchas ganas de abrzarte baobei, espero podamos seguir saliendo adelante juntos. Te extraño demshiado y de evrdad michas gracias por todo el esfuerzso que haces por mi eres de lo mejor jeje <3, espero te haya gustado todo esto que hice, hice mi mayor esfuerzo por ti. Esho baobao agradezco haberte conocido siempre me haces reir con tus coshas yyyyy tenemos que scarnos mas fotos babaooooooooo",
     "Aunque hoy nos separen kilómetros, cada cosita tuya, cada pizzita, cada ida en el emtro, nuestro hijo Nicolás y cada risa en nuestro nidito siguen siendo mi lugar favorito.",
     "Feliz Navidad, amor mío. Te quiero muchísimo."
   ],
