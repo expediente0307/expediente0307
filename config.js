@@ -38,15 +38,15 @@ const REGALO_CONFIG = {
 
   // 4. GALERÍA DE FOTOS POLAROID (foto1.jpg ... foto9.jpg en la misma carpeta):
   fotos: [
-    { src: "fot1.jpg", caption: "Nosotros siendo los más felices · #01" },
+    { src: "fot1.jpeg", caption: "Nosotros siendo los más felices · #01" },
     { src: "fot2.jpg", caption: "Sesión de fotos en la salita je · #02" },
-    { src: "fot3.jpg", caption: "Caritas de bobos · #03" },
+    { src: "fot3.jpeg", caption: "Caritas de bobos · #03" },
     { src: "fot4.jpg", caption: "Mucha paz contigo baobao · #04" },
     { src: "fot5.jpg", caption: "Beshito jejejeje #05" },
-    { src: "fot6.jpg", caption: "En el expreso de Hogwarts · #06" },
-    { src: "fot7.jpg", caption: "Fotito antigua sisiis · #07" },
+    { src: "fot6.jpeg", caption: "En el expreso de Hogwarts · #06" },
+    { src: "fot7.jpeg", caption: "Fotito antigua sisiis · #07" },
     { src: "fot8.jpg", caption: "Feliz Navidad, Baobao · #08" },
-    { src: "fot9.jpg", caption: "Nuestro hijo oficial: Nicolás · #09" }
+    { src: "fot9.jpeg", caption: "Nuestro hijo oficial: Nicolás · #09" }
   ],
 
   // 5. CUPONERA VINTAGE:
