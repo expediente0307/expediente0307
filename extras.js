@@ -944,7 +944,7 @@ function renderIsaacRoom() {
         <p class="font-type text-[10px] uppercase tracking-[0.22em] text-[#ecd08b]">★ Secret Room Descubierta ★</p>
         <div class="isaac-item-float text-5xl">💖</div>
         <h3 class="font-display text-2xl font-bold text-[#f6ebd4]">Corazón de Baobao</h3>
-        <p class="font-type text-xs text-[#ecd08b]">Calidad 4 · «+∞ Amor · Inmunidad a los "ok" secos»</p>
+        <p class="font-type text-xs text-[#ecd08b]">Calidad 4 · «+∞ Amor ilimitado»</p>
         <p class="text-sm text-[#d6bc90] leading-relaxed max-w-sm mx-auto">
           En vez de una moneda o un centavo, en esta sala secreta había un ítem sagrado guardado solo para ti. Recógelo con cariño ♥
         </p>
