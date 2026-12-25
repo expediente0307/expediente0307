@@ -267,13 +267,13 @@ function showBadge0307Modal() {
       <div class="text-4xl">⚡</div>
       <div>
         <p class="font-type text-[10px] uppercase tracking-widest text-[#7a1b26]">Secreto N.° 2 · 03 + 07</p>
-        <h3 class="font-display text-2xl font-bold text-[#2c1e16]">¡Lumos Corazonus!</h3>
+        <h3 class="font-display text-2xl font-bold text-[#2c1e16]">¡Lumos Corazon!</h3>
       </div>
       <p class="text-lg text-[#3b281c] leading-relaxed">
         Tocaste el <strong>03</strong> siete veces… ¿andabas haciéndole clic a todo como en <em>Rusty Lake</em>, bobo? 👀
       </p>
       <div class="rounded-xl bg-[#1a3b2e] text-[#f6ebd4] p-4 font-type text-xs leading-relaxed space-y-1.5">
-        <p class="text-[#ecd08b]">✦ Registro mágico de Hogwarts & Niquito ✦</p>
+        <p class="text-[#ecd08b]">✦ Registro mágico de Hogwarts & Nico ✦</p>
         <p>Confirmado: desde el <strong>03/07</strong> dejaste encendido el hechizo más bonito en mi corazón (y ni toda la expo de Harry Potter le gana a una tarde contigo en el nidito).</p>
       </div>
       <div class="text-right">
@@ -336,7 +336,7 @@ function showBackpackSecretModal() {
         <p class="font-bold text-[#7a1b26] text-center">*** APUNTES ANTI-MALA-MEMORIA ***</p>
         <p>• <strong>02/09:</strong> Nació el bobo más tierno del planeta (¡tú, Baobao!).</p>
         <p>• <strong>08/03:</strong> Nació tu Niquito (no se te olvide el regalo, ah 💅).</p>
-        <p>• <strong>Exponiendo Infieles (Bonus):</strong> 100% confirmado que Niquito te quiere aunque te arranques al baño con el celu y respondas «ok».</p>
+        <p>• <strong>Exponiendo Infieles (Bonus):</strong> 100% confirmado que Niquito te quiere aunque te arranques al baño con el celu por horas.</p>
       </div>
       <p class="text-sm italic text-center text-[#5c4030]">Tip: prueba teclear <strong>rusty</strong>, <strong>ok</strong> o <strong>pizza</strong> fuera de los cuadros si estás en PC 👀</p>
       <div class="text-right">
@@ -362,9 +362,9 @@ function showCoffeeRingModal() {
       </div>
       <div class="rounded-xl bg-[#1a3b2e] text-[#f6ebd4] p-4 font-type text-xs space-y-2 leading-relaxed">
         <p class="text-[#ecd08b] text-center">✦ Hoja de ruta oficial de nuestra felicidad ✦</p>
-        <p>1. Subir al Metro con sueño camino a vernos.</p>
+        <p>1. Subir al Metro rumbo ap Puente Alto.</p>
         <p>2. Comer <strong>Little Caesars</strong> y pelear por las <strong>papas del Wendy's</strong>.</p>
-        <p>3. Terminar en el <strong>nidito</strong> diciendo chistes de «chistoso».</p>
+        <p>3. Terminar en el <strong>nidito</strong> solo riendo de todo.</p>
         <p>4. Cerrar el día jugando <strong>Roblox</strong> hasta quedarnos dormidos.</p>
       </div>
       <p class="font-hand text-2xl text-center text-[#7a1b26]">El plan más simple del mundo… y el que más amo ♥</p>
@@ -520,8 +520,8 @@ const KONAMI = ["arrowup","arrowup","arrowdown","arrowdown","arrowleft","arrowri
 let konamiIdx = 0;
 let keyBuffer = "";
 const FUN_TYPED_TOASTS = {
-  "ok": { msg: "¿Me acabas de teclear «ok» hasta afuera de los formularios? Bobo.", type: "error" },
-  "rusty": { msg: "Sí, le puse vibra de Rusty Lake especialmente pa’ ti 👀", type: "gold" },
+  "ok": { msg: "¿Me acabas de teclear «ok» hasta afuera de los formularios? ", type: "error" },
+  "rusty": { msg: "Sí, le puse vibra de Rusty Lake especialmente pa’ ti.", type: "gold" },
   "asta": { msg: "¡Mada da! Sigue buscando secretos, Caballero Mágico.", type: "gold" },
   "nico": { msg: "Nico está arriba vigilándote… hazle 5 mimos 🧸", type: "info" },
   "pizza": { msg: "¿Little Caesars + papas del Wendy's? Te invito con el cupón N.° 002 🍕", type: "gold" },
