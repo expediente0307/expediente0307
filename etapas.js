@@ -6,7 +6,7 @@ window.pokeStage0Seal = function (el) {
   el.classList.remove("seal-lubdub");
   void el.offsetWidth;
   el.classList.add("seal-lubdub");
-  showToast("¡Ey! No me aplastes el sello todavía, bobo ♥", "info");
+  showToast("¡Ey! No me aplastes el sello todavía, bobis ♥", "info");
 };
 
 function renderStage0(root) {
@@ -33,10 +33,10 @@ function renderStage0(root) {
         <form id="stage0Form" class="space-y-4 text-left">
           <div>
             <label class="block font-type text-xs uppercase tracking-wider text-[#5c4030] mb-1">¿Cuál es tu apodo nuevo (el que te digo recientemente)?</label>
-            <input id="s0Nick" type="text" autocomplete="off" placeholder="Escribe tu apodo..." class="w-full rounded-xl bg-[#fffaf0] border border-[#b5925b] px-4 py-3 font-type text-sm text-[#2c1e16] focus:outline-none focus:ring-2 focus:ring-[#7a1b26]/40" />
+            <input id="s0Nick" type="text" autocomplete="off" placeholder="Escribe tu apodo mas reciente..." class="w-full rounded-xl bg-[#fffaf0] border border-[#b5925b] px-4 py-3 font-type text-sm text-[#2c1e16] focus:outline-none focus:ring-2 focus:ring-[#7a1b26]/40" />
           </div>
           <div>
-            <label class="block font-type text-xs uppercase tracking-wider text-[#5c4030] mb-1">¿En qué fecha empezamos a pololear? (DD/MM)</label>
+            <label class="block font-type text-xs uppercase tracking-wider text-[#5c4030] mb-1">¿En qué fecha nos hicimos novios? (DD/MM)</label>
             <input id="s0Date" type="text" autocomplete="off" placeholder="Ej: 15/08" class="w-full rounded-xl bg-[#fffaf0] border border-[#b5925b] px-4 py-3 font-type text-sm text-[#2c1e16] focus:outline-none focus:ring-2 focus:ring-[#7a1b26]/40" />
           </div>
           <div id="s0Error" class="hidden rounded-xl bg-[#7a1b26]/10 border border-[#7a1b26]/40 px-3.5 py-2.5 font-type text-xs text-[#7a1b26]"></div>
@@ -69,10 +69,10 @@ function renderStage0(root) {
     const err = document.getElementById("s0Error");
 
     const roasts = {
-      "ok": "Si me respondes un triste «ok» en la entrada te cierro el archivo pa’ siempre, bobo.",
+      "ok": "Si me respondes un «ok» en la entrada te cierro el archivo pa’ siempre.",
       "bobo": "Bobo eres tú, pero ese no es tu apodo nuevo.",
       "perrita": "Jajaja sí te digo así de bromita, pero pon el apodo tierno nuevo.",
-      "niquito": "¡Ese soy yo! Pon el tuyo, distraído.",
+      "niquito": "¡Esa soy yo! Pon el tuyo, distraído.",
       "bebe": "Muy genérico po, quiero el apodo nuevo.",
       "mamor": "Tierno, pero no es el apodo nuevo que te inventé.",
       "chistoso": "Guarda esa palabra… te va a servir más adelante.",
@@ -82,7 +82,7 @@ function renderStage0(root) {
       "roblox": "Ahora no es momento de Roblox, concéntrate po.",
       "wendys": "Mmm papas del Wendy's… pero no es tu apodo nuevo.",
       "little caesars": "Amo la pizza, pero no es tu apodo nuevo.",
-      "rusty lake": "¡Conque te gustan los secretos ocultos! Explora cada rincón de la página, hay varios 👀",
+      "rusty lake": "¡Conque te gustan los secretos ocultos! Explora cada rincón de la página, hay varios.",
       "pipi": "Pipipi ya ya, no llores que es facilito: empieza con B.",
       "bano": "No te arranques al baño todavía, primero entra al expediente.",
       "black clover": "Grimorio equivocado, pero me encanta que te acuerdes."
@@ -135,7 +135,7 @@ const DESK_ITEMS = [
     body: `
       <div class="font-type text-xs space-y-2 border-y border-dashed border-[#8a6829] py-3">
         <p class="font-bold text-center">*** COMBO OFICIAL DE PAREJA ***</p>
-        <p>1x Pizza Little Caesars (la de siempre)</p>
+        <p>1x Pizza Little Caesars</p>
         <p>2x Papas del Wendy's (no se comparten)</p>
         <p class="pt-2 italic text-[#7a1b26]">Nota al pie: "WENDYS" tiene <strong>6 letras</strong>. Quédate con ese número — se usa en la Bóveda Final.</p>
       </div>
@@ -145,10 +145,10 @@ const DESK_ITEMS = [
   {
     id: "metro",
     icon: "🚇",
-    title: "Boleto de Metro",
+    title: "Ruta de Metro",
     tag: "Rumbo a la U",
     body: `
-      <p class="text-lg">Un boleto arrugado que huele a nostalgia universitaria. Líneas usadas para vernos y llegar a nuestro nidito:</p>
+      <p class="text-lg">Una ruta haceindo dos combinaciones. Líneas usadas para vernos y llegar al sufrimiento digo universidad je:</p>
       <div class="my-3 flex justify-center gap-2 font-display font-bold text-lg">
         <span class="px-3 py-1 rounded-full bg-[#1a3b2e] text-[#ecd08b]">L4</span>
         <span class="px-3 py-1 rounded-full bg-[#1a3b2e] text-[#ecd08b]">L4A</span>
@@ -185,10 +185,10 @@ const DESK_ITEMS = [
   {
     id: "sobre",
     icon: "✉️",
-    title: "Incidente N.° 01 — El Combo en la Wata",
+    title: "Incidente N.° 01 — El Combo en la watita je",
     tag: "Clasificado",
     body: `
-      <p class="text-lg">Cuando recién estábamos hablando y todavía no sentíamos nada… <strong>te di un combo en la wata y te dolió de verdad.</strong> Perdón, pero sigue siendo mi anécdota favorita de origen.</p>
+      <p class="text-lg">Cuando recién estábamos hablando y todavía no sentíamos nada… <strong>te di un combo en la wata y te dolió jejejej.</strong> Perdón, pero sigue siendo mi anécdota favorita de origen.</p>
       <div class="mt-3 p-3 rounded-xl bg-[#1a3b2e] text-[#ecd08b] font-type text-xs text-center">
         🗝️ ¡Encontraste una <strong>Llave de Latón</strong> escondida dentro del sobre!
       </div>
@@ -202,33 +202,33 @@ const DESK_ITEMS = [
     title: "Servilleta del Primer Picnic",
     tag: "Dulce recuerdo",
     body: `
-      <p class="text-lg">Doblada con cuidado. Tiene una mancha de pasto y la sensación exacta de haber estado felices con poquísimo.</p>
+      <p class="text-lg">Doblada con cuidado. Tiene una mancha de chocolate y la sensación exacta de haber estado felices con poquísimo.</p>
       <p class="font-type text-xs mt-2 text-[#5c4030]">“En nuestra placita, el tiempo siempre pasa más lento.”</p>
     `
   },
   {
     id: "infieles",
     icon: "🕵️",
-    title: "Lista «Exponiendo Infieles»",
+    title: "Lista «Molestar»",
     tag: "Evidencia",
     body: `
       <ul class="font-type text-xs space-y-2 list-disc pl-5 text-[#2c1e16]">
-        <li><strong>47</strong> mensajes diciendo un triste «ok».</li>
+        <li><strong>67</strong> mensajes diciendo un «ok», «bueno», «chao».</li>
         <li><strong>12 horas</strong> jugando Roblox sin soltarnos.</li>
-        <li><strong>1 búsqueda sospechosa:</strong> cómo ir al baño a hacer popó sin que Niquito te moleste.</li>
+        <li><strong>1 bromita:</strong> cada vez que vas al baño y molestarte ay.</li>
       </ul>
-      <p class="text-sm italic mt-3 text-[#7a1b26]">(Sí, no te vas a salvar nunca de ese chiste.)</p>
+      <p class="text-sm italic mt-3 text-[#7a1b26]">(Sí, no te vas a salvar nunca de eso.)</p>
     `
   },
   {
     id: "nico",
     icon: "🧸",
-    title: "Nuestro hijo: Nicolás («Nico»)",
+    title: "Nuestro hijo: Nicolás",
     tag: "Custodia compartida",
     body: `
-      <p class="text-lg">Sentado en la esquina del escritorio vigilando que no hagas trampa. El peluche más importante de la familia: <strong>Nicolás</strong>, aunque todos le decimos <strong>Nico</strong>.</p>
+      <p class="text-lg">Sentado en la esquina del escritorio vigilando que no hagas trampa. El miembro más importante de la familia: <strong>Nicolás</strong>, aunque le decimos <strong>Nico</strong>.</p>
       <div class="mt-3 p-3 rounded-xl bg-[#ebd9b4]/80 border border-[#8a6829] font-type text-xs text-[#2c1e16]">
-        🧸 <em>Cartelito en su patita:</em> “Soy hijo de Baobao y Niquito. Dato para la Bóveda: mi apodo <strong>NICO</strong> tiene <strong>4 letras</strong>. ¡No me olvides, papá!”
+        🧸 <em>Cartelito en su patita:</em> “Soy hijo de Mati y Nico. Dato para la Bóveda: mi apodo <strong>NICO</strong> tiene <strong>4 letras</strong>. ¡No me olvides, papá!”
       </div>
     `,
     clue: { id: "nico4", label: "NICO = 4", icon: "🧸" }
@@ -353,7 +353,7 @@ window.openDrawer = function () {
         Para pasar a la <strong>Etapa II (La Revancha del Test)</strong>, escribe la palabra que siempre repetimos burlándonos de ese amigo/conocido:
       </div>
       <form onsubmit="submitDrawerWord(event)" class="space-y-3">
-        <input id="drawerWordInput" type="text" autocomplete="off" placeholder="Pista: empieza con Ch..." class="w-full rounded-xl bg-[#fffaf0] border border-[#b5925b] px-4 py-3 font-type text-sm text-[#2c1e16]" />
+        <input id="drawerWordInput" type="text" autocomplete="off" placeholder="Pista: empieza con C..." class="w-full rounded-xl bg-[#fffaf0] border border-[#b5925b] px-4 py-3 font-type text-sm text-[#2c1e16]" />
         <div id="drawerErr" class="hidden font-type text-xs text-[#7a1b26]"></div>
         <button type="submit" class="brass-btn w-full py-3 rounded-full text-sm cursor-pointer">Desbloquear Etapa II →</button>
       </form>
@@ -382,7 +382,7 @@ window.submitDrawerWord = function (e) {
    ========================================================================= */
 const QUIZ_QUESTIONS = [
   {
-    q: "¿Cuántas hojas tiene el trébol del grimorio de Asta (Black Clover)?",
+    q: "¿Cuántas hojas tiene el trébol del grimorio de Asta?",
     options: ["3 hojas", "4 hojas", "5 hojas", "6 hojas"],
     correct: 2,
     roast: "¿Y así dices que amas Black Clover? ¡En la quinta habita el demonio, bobo!",
@@ -392,7 +392,7 @@ const QUIZ_QUESTIONS = [
     q: "¿A qué escuadrón de Caballeros Mágicos pertenece Asta?",
     options: ["Amanecer Dorado", "Toros Negros", "Águilas Plateadas", "Leones Carmesí"],
     correct: 1,
-    roast: "¡Nooo! Asta es de los más caóticos, igual que tú cuando no te bañas."
+    roast: "¡Nooo! Asta es de los más caóticos, igual que tus rulos cuando no te bañas."
   },
   {
     q: "Entre «El Libro de la Vida» y «Como caído del cielo», ¿cuál amas más tú?",
@@ -401,14 +401,14 @@ const QUIZ_QUESTIONS = [
     roast: "Como caído del cielo la amamos los dos, pero TÚ amas más El Libro de la Vida. ¡Pésima memoria!"
   },
   {
-    q: "¿Quién es más probable que responda un triste «ok»?",
-    options: ["Niquito", "Baobao", "El hermano", "El cajero del Little Caesars"],
+    q: "¿Quién es más probable que responda un «ok»?",
+    options: ["Niquito", "Baobao", "Nicolás", "El cajero del Little Caesars"],
     correct: 1,
-    roast: "¡Mentira! Sabes perfectamente que el culpable del «ok» eres tú, bobo."
+    roast: "¡Mentira! Sabes perfectamente que el culpable del «ok» eres tú."
   },
   {
-    q: "Exponiendo Infieles: ¿qué te da vergüenza admitir?",
-    options: ["Que tienes mala memoria", "Que vas al baño a hacer popó", "Que amas las papas del Wendy's", "Que me quieres mucho"],
+    q: "¿Qué te da vergüenza admitir?",
+    options: ["Que tienes mala memoria", "Que vas al baño a hacer popo", "Que amas las papas del Wendy's", "Que me quieres mucho"],
     correct: 1,
     roast: "Eso ya lo sabe todo el mundo… pero lo que de verdad te da vergüenza es el baño."
   },
@@ -420,7 +420,7 @@ const QUIZ_QUESTIONS = [
   },
   {
     q: "¿Cómo te pillo cuando no te bañaste?",
-    options: ["Por el olor a pizza", "Porque se te nota ene en los rulos", "Porque respondes «ok»", "Nunca me pillas"],
+    options: ["Por el olor a pizza", "Porque se te nota en los rulos", "Porque respondes «ok»", "Nunca me pillas"],
     correct: 1,
     roast: "Los rulos nunca mienten, Baobao. ¡Prueba otra!"
   }
@@ -449,7 +449,7 @@ function renderStage2(root) {
           </div>
           <div id="quizRoast" class="hidden rounded-xl bg-[#7a1b26]/10 border border-[#7a1b26]/40 px-4 py-3 font-type text-xs text-[#7a1b26]"></div>
         ` : `
-          <h3 class="font-display text-xl sm:text-2xl font-bold text-[#2c1e16] leading-snug">8. Última pregunta: ¿cómo le decimos a nuestro «nidito de amor» (ese lugar donde nos sentamos a existir)?</h3>
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-[#2c1e16] leading-snug">8. Última pregunta: ¿cómo le decimos a nuestro placita que siemore vamosh (ese lugar donde nos sentamos a querernos)?</h3>
           <form onsubmit="submitQuizFinal(event)" class="space-y-4">
             <input id="q8Input" type="text" autocomplete="off" placeholder="Escribe el lugar..." class="w-full rounded-xl bg-[#fffaf0] border border-[#b5925b] px-4 py-3 font-type text-sm text-[#2c1e16]" />
             <div id="quizRoast" class="hidden rounded-xl bg-[#7a1b26]/10 border border-[#7a1b26]/40 px-4 py-3 font-type text-xs text-[#7a1b26]"></div>
@@ -482,7 +482,7 @@ window.answerQuiz = function (choice) {
 window.submitQuizFinal = function (e) {
   e.preventDefault();
   const val = normalizeText(document.getElementById("q8Input").value);
-  const valid = ["placita", "la placita", "plaza", "la plaza", "nidito de amor", "el nidito"];
+  const valid = ["nidito de amor", "nestro nidito d eamor", "nido de amor", "nidito", "nidito de amor", "el nidito"];
   const roastBox = document.getElementById("quizRoast");
   if (valid.some(v => val.includes(v))) {
     state.quizDone = true;
@@ -1041,7 +1041,7 @@ function renderStage4(root) {
               <li><strong>🍟 WENDYS</strong> → Boleta en el Escritorio (Etapa I).</li>
               <li><strong>🚇 Líneas</strong> → Boleto de Metro en el Escritorio (Etapa I).</li>
               <li><strong>🔄 César</strong> → Post-it del Escritorio / Etapa III.</li>
-              <li><strong>🧸 NICO</strong> → Peluche Nicolás en el Escritorio (Etapa I).</li>
+              <li><strong>🧸 NICO</strong> → Nicolás en el Escritorio (Etapa I).</li>
               <li><strong>🎂 Edades</strong> → Cajón Secreto (Etapa I).</li>
               <li><strong>🍀 Trébol</strong> → Pregunta 1 del Test (Etapa II).</li>
               <li><strong>∫ Integral E</strong> → Haz <em>u = x³ + 1</em> ⇒ <em>du = 3x² dx</em>. Cambia 60x² dx por 20 du, integra <em>20u³ du</em> y divide 20 por el nuevo exponente (4).</li>
@@ -1100,7 +1100,7 @@ window.checkTimeline = function () {
     showToast("¡Memoria desbloqueada! Ahora calcula la clave de 5 dígitos.", "gold");
   } else {
     playErrorWood();
-    showToast("Mmm… el orden no es ese. Recuerda: primero fue el combo en la wata y al final tu hermano.", "error");
+    showToast("Mmm… el orden no es ese. Recuerda: primero fue el combo y al final lo de tu hermano.", "error");
   }
 };
 
@@ -1155,7 +1155,7 @@ function renderStage5(root) {
       <div class="text-center">
         <p class="font-type text-xs uppercase tracking-[0.24em] text-[#ecd08b]">Etapa V · Expediente Abierto</p>
         <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-[#f6ebd4]">Feliz Navidad, ${REGALO_CONFIG.para}</h2>
-        <p class="font-hand text-2xl text-[#d6bc90] mt-1">Todo tuyo, con amor de ${REGALO_CONFIG.de} (y de Nico 🧸)</p>
+        <p class="font-hand text-2xl text-[#d6bc90] mt-1">Todo tuya, con amor de ${REGALO_CONFIG.de} (y de Nico 🧸)</p>
       </div>
 
       <!-- 5.1 Sobre con Sello de Lacre y Carta -->
@@ -1337,7 +1337,7 @@ document.getElementById("cloverBtn").addEventListener("click", () => {
     <div class="text-center space-y-4">
       <div class="text-4xl">🍀</div>
       <h3 class="font-display text-2xl font-bold text-[#2c1e16]">¡Encontraste el trébol de 5 hojas!</h3>
-      <p class="text-base text-[#5c4030]">Para abrir la <strong>Postdata Secreta</strong> y el cupón oculto N.° 000, escribe la palabra meme secreta:</p>
+      <p class="text-base text-[#5c4030]">Para abrir la <strong>Postdata Secreta</strong> y el cupón oculto N.° 000, escribe la palabra que repetimos de roblots actualmente:</p>
       <form onsubmit="submitSecretWord(event)" class="space-y-3">
         <input id="secretWordInput" type="text" autocomplete="off" placeholder="Pista: empieza con H..." class="w-full rounded-xl bg-[#fffaf0] border border-[#b5925b] px-4 py-3 font-type text-sm text-[#2c1e16]" />
         <div id="secretErr" class="hidden font-type text-xs text-[#7a1b26]"></div>
@@ -1360,7 +1360,7 @@ window.submitSecretWord = function (e) {
   } else {
     playErrorWood();
     const err = document.getElementById("secretErr");
-    err.textContent = "Nop… esa no es la palabra meme.";
+    err.textContent = "Nop… esa no es la palabra.";
     err.classList.remove("hidden");
   }
 };
