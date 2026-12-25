@@ -80,7 +80,7 @@ const REGALO_CONFIG = {
       nombre: "Te quiero",
       quien: "Niquito",
       linea: "Te quiero muchísimo ♥",
-      img: "img/fig.png",
+      img: "img/fig1.png",
       audio: "audios/te_quiero.mp3",
       tipo: "niquito_heart"
     },
@@ -89,7 +89,7 @@ const REGALO_CONFIG = {
       nombre: "Bobo",
       quien: "Niquito",
       linea: "Eres un bobo",
-      img: "img/fig.png",
+      img: "img/fig2.png",
       audio: "audios/bobo.mp3",
       tipo: "niquito_wink"
     },
@@ -98,7 +98,7 @@ const REGALO_CONFIG = {
       nombre: "¿Baobao?",
       quien: "Niquito",
       linea: "¿Me quieres, baobao?",
-      img: "img/fig.png",
+      img: "img/fig3.png",
       audio: "audios/me_quieres.mp3",
       tipo: "niquito_curious"
     },
@@ -107,7 +107,7 @@ const REGALO_CONFIG = {
       nombre: "Te extraño",
       quien: "Niquito",
       linea: "Te extraño mucho, amor",
-      img: "img/fig.png",
+      img: "img/fig4.png",
       audio: "audios/te_extrano.mp3",
       tipo: "niquito_miss"
     },
