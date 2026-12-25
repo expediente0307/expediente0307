@@ -3,8 +3,8 @@
    ========================================================================= */
 const REGALO_CONFIG = {
   para: "Baobao",
-  de: "Niquito",
-  fechaCarta: "24 de diciembre de 2026",
+  de: "Nicu",
+  fechaCarta: "25 de diciembre de 2026",
 
   // 0. MÚSICA DE FONDO ("Te amo y más" — El Libro de la Vida):
   // Guarda el audio como "te_amo_y_mas.mp3" en la MISMA carpeta que este HTML.
@@ -25,41 +25,41 @@ const REGALO_CONFIG = {
   // 2. CARTA PRINCIPAL (reemplaza el texto placeholder por tu carta real):
   cartaParrafos: [
     "Mi Baobao:",
-    "Si estás leyendo esto es porque sobreviviste al interrogatorio, al cifrado César, al Morse, al rompecabezas extra, a las matemáticas (¡hasta a una integral!) con la ayuda de Nico y a que te recordaran lo de los rulos. Gracias por seguirme el juego incluso a distancia.",
-    "Hice este pequeño expediente porque quería devolverte un poquito de lo lindo que fue tu calendario de adviento para mí. [AQUÍ PEGA TU CARTA LARGA REAL: recuerda poner todo lo que sientes por él, cómo se conocieron, cuánto lo extrañas en Navidad y lo mucho que te gusta ser su Niquito.]",
-    "Aunque hoy nos separen kilómetros, cada bobada tuya, cada pizza en el Little Caesars, cada ida en la Línea 4, nuestro hijo Nicolás vigilándonos y cada risa en el nidito siguen siendo mi lugar favorito.",
-    "Feliz Navidad, amor mío. Te amo muchísimo."
+    "Si estás leyendo esto es porque sobreviviste al interrogatorio, al cifrado César, al Morse, al rompecabezas extra, a las matemáticas (hasta a una integral omg!) jeje. Gracias por seguirme el juego incluso a distancia.",
+    "Hice este pequeño expediente porque quería devolverte un poquito de lo lindo que fue tu calendario de adviento para mí. [Mi Baobao, apesar de todas dificultades por las que pasamos y estamos pasando, quiero seguir intentando como antes. Sé que yo aun tengo cositas en cuanto confianza pero eso no quita mi cariño por ti jeje, tengo muchas ganas de abrzarte baobei, espero podamos seguir saliendo adelante juntos. Te extraño demshiado y de evrdad michas gracias por todo el esfuerzso que haces por mi eres de lo mejor jeje <3, espero te haya gustado todo esto que hice, hice mi mayor esfuerzo por ti. Esho baobao agradezco haberte conocido siempre me haces reir con tus coshas yyyyy tenemos que scarnos mas fotos babaooooooooo]",
+    "Aunque hoy nos separen kilómetros, cada cosita tuya, cada pizzita, cada ida en el emtro, nuestro hijo Nicolás y cada risa en nuestro nidito siguen siendo mi lugar favorito.",
+    "Feliz Navidad, amor mío. Te quiero muchísimo."
   ],
   cartaFirma: "Tu Niquito ♥",
 
   // 3. POSTDATA SECRETA (solo se abre al encontrar el trébol de 5 hojas y escribir "Hushushus"):
   postdataTitulo: "Postdata Clasificada · Solo para Baobao",
-  postdataTexto: "[AQUÍ PEGA TU POSTDATA SECRETA: algún mensaje extra, una promesa especial, un chiste prohibido o la pista de una sorpresa real cuando se vuelvan a ver.] ¡Y recuerda dejar de responderme solo «ok», bobo!",
+  postdataTexto: "¡Que inteligente eres babobei!, pornto veremos juntosh tu anime fav te queroo ¡Y recuerda dejar de responderme solo «ok» o «bueno», bobo!",
 
   // 4. GALERÍA DE FOTOS POLAROID (foto1.jpg ... foto9.jpg en la misma carpeta):
   fotos: [
-    { src: "foto1.jpg", caption: "Nosotros siendo los más felices · #01" },
-    { src: "foto2.jpg", caption: "Salida favorita del año · #02" },
-    { src: "foto3.jpg", caption: "Caritas de bobos · #03" },
-    { src: "foto4.jpg", caption: "Pizza, papas y amor · #04" },
-    { src: "foto5.jpg", caption: "Nuestro nidito · #05" },
-    { src: "foto6.jpg", caption: "Un recuerdo para guardar · #06" },
-    { src: "foto7.jpg", caption: "Puro cariño a distancia · #07" },
-    { src: "foto8.jpg", caption: "Feliz Navidad, Baobao · #08" },
-    { src: "foto9.jpg", caption: "Nuestro hijo oficial: Nicolás (Nico) · #09" }
+    { src: "fot1.jpg", caption: "Nosotros siendo los más felices · #01" },
+    { src: "fot2.jpg", caption: "Sesión de fotos en la salita je · #02" },
+    { src: "fot3.jpg", caption: "Caritas de bobos · #03" },
+    { src: "fot4.jpg", caption: "Mucha paz contigo baobao · #04" },
+    { src: "fot5.jpg", caption: "Beshito jejejeje #05" },
+    { src: "fot6.jpg", caption: "En el expreso de Hogwarts · #06" },
+    { src: "fot7.jpg", caption: "Fotito antigua sisiis · #07" },
+    { src: "fot8.jpg", caption: "Feliz Navidad, Baobao · #08" },
+    { src: "fot9.jpg", caption: "Nuestro hijo oficial: Nicolás · #09" }
   ],
 
   // 5. CUPONERA VINTAGE:
   cupones: [
-    { id: "c001", num: "001", titulo: "Día Oficial del «Sí a Todo»", desc: "Durante 24 horas completas, Niquito dice sí a tus planes, antojos y caprichos (términos legales sujetos a sentido común).", icono: "👑" },
-    { id: "c002", num: "002", titulo: "Pizza Little Caesars + Papas del Wendy's", desc: "Combo sagrado 100% pagado por Niquito para comer sin culpa y reírnos de cualquier cosa.", icono: "🍕" },
-    { id: "c003", num: "003", titulo: "Función Privada: Tú Eliges la Peli", desc: "Maratón oficial de El Libro de la Vida, Como caído del cielo o la película que tú mandes.", icono: "🎬" },
-    { id: "c004", num: "004", titulo: "Tregua del Baño + Abrazos Ilimitados", desc: "Un pase libre sin burlas cuando vayas al baño, acompañado de abrazos eternos y cariñitos.", icono: "🫂" },
+    { id: "c001", num: "001", titulo: "Día Oficial del «Sí a Todo»", desc: "Durante 24 horas completas, Yo, Nicole diré sí a tus planes, antojos y caprichos (términos legales sujetos a sentido común).", icono: "👑" },
+    { id: "c002", num: "002", titulo: "Pizza Little Caesars + Papas del Wendy's", desc: "Combo sagrado 100% pagado por mí (puede variar jeje) para comer sin culpa y reírnos de cualquier cosa.", icono: "🍕" },
+    { id: "c003", num: "003", titulo: "Tú Eliges la Peli", desc: "Maratón oficial de El Libro de la Vida, Como caído del cielo o la película que tú mandes.", icono: "🎬" },
+    { id: "c004", num: "004", titulo: "Abrazos y beshos Ilimitados + mucho carino", desc: "Un pase libre de abrazos eternos y cariñitos.", icono: "🫂" },
     { id: "c005", num: "005", titulo: "Cita Sorpresa en el Nidito", desc: "Una tarde completa juntos en nuestra placita, con picnic y cero apuro para despedirnos.", icono: "🌿" },
-    { id: "c006", num: "006", titulo: "Retrato Familiar Oficial con Nico", desc: "Sesión de fotos obligatoria (y sin quejas) de papá Baobao, mamá Niquito y nuestro hijo Nicolás.", icono: "🧸" }
+    { id: "c006", num: "006", titulo: "Retrato Familiar Oficial con Nico", desc: "Sesión de fotos obligatoria (y sin quejas) de papá Baobao, mamá Nico y nuestro hijo Nicolás.", icono: "🧸" }
   ],
   cuponSecreto: {
-    id: "c000", num: "000", titulo: "Pacto Anti-«ok»", desc: "Vale secreto por haber encontrado el trébol de 5 hojas: un perdón automático por cualquier «ok» seco o mala memoria.", icono: "🍀"
+    id: "c000", num: "000", titulo: "Cupón del perdón", desc: "Vale secreto por haber encontrado el trébol de 5 hojas: un perdón automático por cualquier «ok» o «Bueno» seco o mala memoria.", icono: "🍀"
   },
   // Cupón extra al descubrir el Modo Fiesta Secreto (Secreto #8):
   cuponFiesta: {
@@ -67,10 +67,10 @@ const REGALO_CONFIG = {
   },
 
   // 6. ROMPECABEZAS EXTRA OPCIONAL (botón tras la Etapa III y disponible en Etapa V):
-  puzzleImagen: "puzzle.jpg",
-  puzzleTitulo: "Rompecabezas Secreto de Nosotros",
+  puzzleImagen: "puzzle.jpeg",
+  puzzleTitulo: "Rompecabezas Secreto de Nosotros hushushus",
   puzzleSubtitulo: "Elige 3×3 (9 piezas) o 4×4 (16 piezas) y toca dos fichas para intercambiarlas.",
-  puzzleMensajeVictoria: "¡Lo armaste, Baobao! Oficialmente tienes mejor memoria visual que memoria pa’ las fechas.",
+  puzzleMensajeVictoria: "¡Lo armaste, Baobao! Oficialmente tienes mejor memoria visual que memoria pa’ recordar moemntos ja.",
   puzzleGrillaInicial: 3,
 
   // 7. FIGURITAS INTERACTIVAS CON VOZ (aparecen desde la Etapa 0 en adelante):
@@ -123,8 +123,8 @@ const REGALO_CONFIG = {
   ],
 
   // 8. TEXTOS EDITABLES DE LOS GUIÑOS OCULTOS (los 8 secretos):
-  deseoNavidadSecreto: "[AQUÍ PUEDES ESCRIBIR TU DESEO REAL DE NAVIDAD CON ÉL: por ejemplo, abrazarlo fuerte en la placita, pasar el próximo año juntos o hacer un viaje soñado.]",
-  mensajeTodosSecretos: "¡Encontraste los 8 secretos escondidos! Eres oficialmente el mejor detective de Niquito (sí, nivel Rusty Lake + Black Clover).",
+  deseoNavidadSecreto: "Deseo que el proximo año o años podamosh estar juntos y pasar navidad abrazandonos y comiendo mucho, lo espero mucho cuac cuac",
+  mensajeTodosSecretos: "¡Encontraste los 8 secretos escondidos! Eres oficialmente el mejor detective.",
   secretos: [
     {
       id: "clover_hushushus",
@@ -135,14 +135,14 @@ const REGALO_CONFIG = {
     {
       id: "badge_0307",
       icon: "⚡",
-      titulo: "Hechizo 03/07 · Lumos Corazonus",
+      titulo: "Hechizo 03/07 · Lumos Corazon",
       pista: "Arriba a la izquierda hay un día marcado en rojo… si lo tocas el número de nuestro mes, algo despierta."
     },
     {
       id: "nico_mimos",
       icon: "🧸",
       titulo: "Certificado de Papá del Año",
-      pista: "Nuestro hijo de peluche en el Rincón de Voces ama que le hagan cariño cinco veces."
+      pista: "Nuestro querido hijo en el Rincón de Voces ama que le hagan cariño cinco veces."
     },
     {
       id: "bolsillo_secreto",
@@ -154,7 +154,7 @@ const REGALO_CONFIG = {
       id: "coffee_ring",
       icon: "☕",
       titulo: "Aro de Café · Tour L4 → L4A → L2",
-      pista: "Sobre la madera del Escritorio Vintage alguien dejó la marca de una taza de café…"
+      pista: "Sobre la madera del Escritorio Vintage alguien dejó la marca de una taza de café con un corazón…"
     },
     {
       id: "vinyl_side_b",
