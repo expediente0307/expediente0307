@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Expediente N.° 0307 · Navidad para Baobao</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts Vintage -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Special+Elite&display=swap" rel="stylesheet" />
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="extras.css" />
+</head>
+<body class="relative min-h-screen flex flex-col">
+
+  <!-- Ambient Candlelight & Snow -->
+  <div class="candle-corner"></div>
+  <canvas id="snowCanvas"></canvas>
+
+  <!-- Hidden Shooting Star Layer (Secret #7) -->
+  <div id="shootingStarLayer" aria-hidden="true"></div>
+
+  <!-- Hidden Background Audio ("Te amo y más" — El Libro de la Vida) -->
+  <audio id="bgMusic" loop preload="metadata"></audio>
+  <!-- Hidden Audio for Interactive Figures -->
+  <audio id="figureAudio" preload="none"></audio>
+
+  <!-- Sticky Top HUD -->
+  <header class="sticky top-0 z-30 w-full backdrop-blur-md bg-[#07130f]/85 border-b border-[#c9a152]/35 px-3 sm:px-6 py-2.5">
+    <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <button id="badge03Btn" type="button" class="w-8 h-8 rounded-full flex items-center justify-center bg-[#7a1b26] border border-[#ecd08b]/60 shadow shrink-0 cursor-pointer hover:brightness-110 transition focus:outline-none" title="Expediente N.° 0307" aria-label="Sello 03">
+          <span class="font-display text-xs font-bold text-[#f6ebd4]">03</span>
+        </button>
+        <div class="leading-tight truncate">
+          <div class="font-display text-sm sm:text-base font-bold text-[#ecd08b] tracking-wide truncate">Expediente N.° 0307</div>
+          <div class="font-type text-[10px] sm:text-[11px] text-[#d6bc90]/80">Navidad para Baobao · de Niquito</div>
+        </div>
+      </div>
+
+      <!-- Stage Pips (0 - V) -->
+      <nav id="stagePips" class="flex items-center gap-1.5 sm:gap-2 order-3 sm:order-2 w-full sm:w-auto justify-center" aria-label="Progreso de etapas"></nav>
+
+      <!-- Controls -->
+      <div class="flex items-center gap-1.5 sm:gap-2 order-2 sm:order-3">
+        <button id="bgMusicToggle" type="button" class="px-2.5 py-1.5 rounded-full text-xs font-type border border-[#c9a152]/60 bg-[#2a1d10]/90 text-[#ecd08b] hover:bg-[#3a2815] transition flex items-center gap-1.5 cursor-pointer" title="Música de fondo: Te amo y más">
+          <span id="bgMusicIcon">♫</span>
+          <span class="hidden sm:inline" id="bgMusicLabel">Música</span>
+        </button>
+        <button id="soundToggle" type="button" class="px-2.5 py-1.5 rounded-full text-xs font-type border border-[#c9a152]/50 bg-[#10261e]/90 text-[#ecd08b] hover:bg-[#1a3b2e] transition flex items-center gap-1.5 cursor-pointer" title="Activar o silenciar efectos (clicks, Morse, lacre)">
+          <span id="soundIcon">🔇</span>
+          <span class="hidden sm:inline" id="soundLabel">Efectos</span>
+        </button>
+        <button id="resetBtn" type="button" class="px-2.5 py-1.5 rounded-full text-xs font-type border border-[#7a1b26]/70 bg-[#2a1014]/80 text-[#f3ccd1] hover:bg-[#7a1b26] transition cursor-pointer" title="Reiniciar expediente">
+          ↺
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Persistent Interactive Figures Shelf (Visible from Stage 0 onwards) -->
+  <section id="figurasShelfWrap" class="relative z-10 w-full max-w-5xl mx-auto px-3 sm:px-6 pt-3">
+    <div id="figurasShelf" class="wood-desk rounded-2xl px-3 py-2.5 sm:px-5 sm:py-3"></div>
+  </section>
+
+  <!-- Main Stage Container -->
+  <main id="appRoot" class="relative z-10 flex-1 w-full max-w-5xl mx-auto px-3 sm:px-6 pt-4 pb-28 sm:pb-32">
+    <!-- Rendered dynamically by JS -->
+  </main>
+
+  <!-- Footer with Hidden 5-Leaf Clover + Discreet Date Easter Egg + Auto-Revealed Secrets Diary Badge -->
+  <footer class="relative z-10 w-full pb-28 pt-2 px-4 text-center">
+    <div class="inline-flex flex-wrap items-center justify-center gap-2 text-xs font-type text-[#d6bc90]/55">
+      <span>Archivo confidencial · <button id="footerDateBtn" type="button" class="bg-transparent border-0 p-0 font-type text-xs text-inherit cursor-pointer hover:text-[#ecd08b]/90 transition" title="24 de diciembre de 2026">24 de diciembre de 2026</button></span>
+      <button id="cloverBtn" type="button" class="opacity-45 hover:opacity-100 hover:scale-125 transition p-1 cursor-pointer" title="¿Un trébol?" aria-label="Trébol secreto">
+        <!-- 5-Leaf Clover SVG -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M12 12 C9.5 6, 14.5 6, 12 12 Z" fill="#4f9d69" stroke="#ecd08b" stroke-width="0.6"/>
+          <path d="M12 12 C6 9, 8 4, 12 12 Z" fill="#3f8556" stroke="#ecd08b" stroke-width="0.6"/>
+          <path d="M12 12 C18 9, 16 4, 12 12 Z" fill="#3f8556" stroke="#ecd08b" stroke-width="0.6"/>
+          <path d="M12 12 C5 15, 9 19, 12 12 Z" fill="#346e47" stroke="#ecd08b" stroke-width="0.6"/>
+          <path d="M12 12 C19 15, 15 19, 12 12 Z" fill="#346e47" stroke="#ecd08b" stroke-width="0.6"/>
+          <path d="M12 12 C12 16, 13.5 19, 14.5 22" stroke="#ecd08b" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <!-- Only appears after discovering the FIRST secret! -->
+      <button id="secretsDiaryBtn" type="button" class="hidden items-center gap-1 rounded-full bg-[#1a3b2e]/90 border border-[#ecd08b]/60 px-2.5 py-0.5 text-[11px] font-type text-[#ecd08b] hover:bg-[#245240] transition cursor-pointer shadow" title="Ver guiños ocultos encontrados">
+        <span>✦</span>
+        <span id="secretsDiaryCount">0/8</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Persistent Bottom Inventory Bar ("Bolsillo de Pistas") -->
+  <aside class="fixed bottom-0 inset-x-0 z-30 bg-[#07130f]/92 backdrop-blur-md border-t border-[#c9a152]/40 px-3 sm:px-5 py-2">
+    <div class="max-w-5xl mx-auto flex items-center gap-2.5 overflow-x-auto">
+      <button id="backpackBtn" type="button" class="shrink-0 flex items-center gap-1.5 pr-2 border-r border-[#c9a152]/30 bg-transparent border-y-0 border-l-0 cursor-pointer hover:brightness-110 transition" title="Bolsillo de Pistas">
+        <span class="text-sm">🎒</span>
+        <span class="font-display text-xs sm:text-sm font-bold text-[#ecd08b] whitespace-nowrap">Bolsillo de Pistas</span>
+      </button>
+      <div id="inventoryItems" class="flex items-center gap-2 min-w-0">
+        <span class="font-type text-[11px] text-[#d6bc90]/60 whitespace-nowrap">Aún no has guardado pistas...</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal Container -->
+  <div id="modalOverlay" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-3 sm:p-5">
+    <div id="modalBox" class="parchment rounded-2xl max-w-lg w-full max-h-[88vh] overflow-y-auto p-5 sm:p-7 stage-enter"></div>
+  </div>
+
+  <!-- Toast Message Container -->
+  <div id="toastWrap" class="fixed top-20 right-3 sm:right-6 z-50 flex flex-col gap-2 pointer-events-none max-w-xs w-full"></div>
+
+  <!-- Scripts en orden (NO cambiar el orden) -->
+  <script src="config.js"></script>
+  <script src="core.js"></script>
+  <script src="etapas.js"></script>
+  <script src="extras.js"></script>
+</body>
+</html>

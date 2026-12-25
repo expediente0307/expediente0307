@@ -1,0 +1,440 @@
+/* =========================================================================
+   EXTRAS.CSS — Minijuegos, Reloj, Raspa y Gana, Mapa y Efectos
+   ========================================================================= */
+
+/* --- Pétalos sutiles de cempasúchil (guiño El Libro de la Vida) --- */
+#marigoldLayer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+.marigold-petal {
+  position: fixed;
+  top: -24px;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 0 4px rgba(242, 148, 34, 0.35));
+  animation: marigoldFall linear infinite;
+}
+@keyframes marigoldFall {
+  0%   { transform: translate3d(0, -10vh, 0) rotate(0deg); opacity: 0; }
+  12%  { opacity: 0.45; }
+  85%  { opacity: 0.38; }
+  100% { transform: translate3d(var(--drift, 40px), 112vh, 0) rotate(320deg); opacity: 0; }
+}
+
+/* --- Barra compacta: Reloj + S.O.S. + Logros + Extras --- */
+.extras-dock {
+  background: linear-gradient(135deg, rgba(16, 38, 30, 0.92), rgba(26, 59, 46, 0.88));
+  border: 1px solid rgba(201, 161, 82, 0.48);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(6px);
+}
+.clock-pill {
+  background: rgba(11, 25, 20, 0.78);
+  border: 1px solid rgba(236, 208, 139, 0.38);
+}
+.clock-num {
+  color: #ecd08b;
+  font-variant-numeric: tabular-nums;
+}
+.extras-chip {
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+.extras-chip:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+.extras-chip:active {
+  transform: scale(0.96);
+}
+
+/* --- Ratita coleccionable (3 apariciones ocultas) --- */
+.secret-rat-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  background: rgba(16, 38, 30, 0.42);
+  border: 1px dashed rgba(236, 208, 139, 0.32);
+  font-size: 16px;
+  opacity: 0.72;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
+  animation: ratWiggle 4.2s ease-in-out infinite;
+}
+.secret-rat-btn:hover {
+  opacity: 1;
+  transform: scale(1.22);
+  border-color: #ecd08b;
+}
+@keyframes ratWiggle {
+  0%, 88%, 100% { transform: rotate(0deg); }
+  92% { transform: rotate(-14deg); }
+  96% { transform: rotate(12deg); }
+}
+
+/* --- Tarjetas Raspa y Gana --- */
+.scratch-wrap {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid #c9a152;
+  background: #fffaf0;
+  height: 112px;
+  box-shadow: inset 0 0 18px rgba(138, 104, 41, 0.14);
+  user-select: none;
+  -webkit-user-select: none;
+}
+.scratch-prize {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+}
+.scratch-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+  transition: opacity 0.45s ease;
+}
+.scratch-canvas:active {
+  cursor: grabbing;
+}
+.scratch-canvas.revealed {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* --- Tiro libre de Básquet --- */
+.hoop-stage {
+  position: relative;
+  height: 168px;
+  border-radius: 18px;
+  background: radial-gradient(circle at 50% 25%, #285241 0%, #112920 75%, #091812 100%);
+  border: 2px solid #c9a152;
+  overflow: hidden;
+}
+.hoop-backboard {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 82px;
+  height: 52px;
+  background: rgba(246, 235, 212, 0.94);
+  border: 3px solid #7a1b26;
+  border-radius: 6px;
+}
+.hoop-backboard::after {
+  content: "";
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 20px;
+  border: 2px solid #7a1b26;
+}
+.hoop-rim {
+  position: absolute;
+  top: 62px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 44px;
+  height: 9px;
+  border-radius: 9999px;
+  border: 3px solid #d95a2b;
+  z-index: 3;
+}
+.hoop-net {
+  position: absolute;
+  top: 68px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 34px;
+  height: 24px;
+  border-left: 2px dashed rgba(246, 235, 212, 0.72);
+  border-right: 2px dashed rgba(246, 235, 212, 0.72);
+  border-bottom: 2px dashed rgba(246, 235, 212, 0.55);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  z-index: 2;
+}
+.bball-actor {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  font-size: 32px;
+  transform: translate(-50%, 0);
+  z-index: 4;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+.bball-actor.shot-swish {
+  animation: bballSwish 0.78s ease-in-out forwards;
+}
+.bball-actor.shot-miss {
+  animation: bballMiss 0.78s ease-in-out forwards;
+}
+@keyframes bballSwish {
+  0%   { transform: translate(-50%, 0) scale(1) rotate(0deg); }
+  45%  { transform: translate(-50%, -108px) scale(0.76) rotate(220deg); }
+  72%  { transform: translate(-50%, -66px) scale(0.7) rotate(360deg); opacity: 1; }
+  100% { transform: translate(-50%, -14px) scale(0.86) rotate(420deg); opacity: 0.9; }
+}
+@keyframes bballMiss {
+  0%   { transform: translate(-50%, 0) scale(1) rotate(0deg); }
+  45%  { transform: translate(-20%, -102px) scale(0.78) rotate(210deg); }
+  75%  { transform: translate(65%, -62px) scale(0.74) rotate(360deg); }
+  100% { transform: translate(92%, 12px) scale(0.8) rotate(500deg); opacity: 0.5; }
+}
+.power-track {
+  position: relative;
+  height: 22px;
+  border-radius: 9999px;
+  background: #142a21;
+  border: 2px solid #c9a152;
+  overflow: hidden;
+}
+.power-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(236, 208, 139, 0.32), rgba(74, 222, 128, 0.72), rgba(236, 208, 139, 0.32));
+  border-left: 1px solid #ecd08b;
+  border-right: 1px solid #ecd08b;
+}
+.power-cursor {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  margin-left: -4px;
+  border-radius: 9999px;
+  background: #f6ebd4;
+  box-shadow: 0 0 10px rgba(255, 241, 201, 0.95);
+}
+
+/* --- Circuito de Robótica (3x3 cables) --- */
+.circuit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 258px;
+  margin: 0 auto;
+}
+.circuit-tile {
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  background: #0d2019;
+  border: 2px solid rgba(201, 161, 82, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  padding: 6px;
+}
+.circuit-tile:hover {
+  border-color: #ecd08b;
+}
+.circuit-tile.powered {
+  border-color: #6ee7b7;
+  background: #103227;
+  box-shadow: 0 0 12px rgba(110, 231, 183, 0.3);
+}
+.circuit-tile svg {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.22s ease;
+}
+.circuit-led {
+  transition: all 0.25s ease;
+}
+.circuit-led.lit {
+  filter: drop-shadow(0 0 10px #fde68a);
+  transform: scale(1.12);
+}
+
+/* --- Pared agrietada / Sala Secreta The Binding of Isaac --- */
+.cracked-wall-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: repeating-linear-gradient(
+    90deg,
+    #312b27 0px,
+    #312b27 18px,
+    #1c1816 18px,
+    #1c1816 20px
+  );
+  border: 1.5px solid rgba(201, 161, 82, 0.45);
+  color: #d6bc90;
+  font-size: 11px;
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+.cracked-wall-btn:hover {
+  transform: scale(1.04);
+  border-color: #ecd08b;
+}
+.isaac-room {
+  background: radial-gradient(circle at 50% 44%, #3c342e 0%, #1c1714 78%, #0d0a09 100%);
+  border: 3px solid #6b5d4d;
+  border-radius: 16px;
+  padding: 18px 14px;
+  box-shadow: inset 0 0 38px rgba(0, 0, 0, 0.78);
+}
+.isaac-item-float {
+  display: inline-block;
+  animation: isaacBob 2.2s ease-in-out infinite;
+  filter: drop-shadow(0 0 12px rgba(236, 208, 139, 0.65));
+}
+@keyframes isaacBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+/* --- Tragamonedas de próxima cita --- */
+.slot-frame {
+  background: linear-gradient(180deg, #2b1d10 0%, #180f07 100%);
+  border: 2px solid #c9a152;
+  border-radius: 18px;
+  padding: 12px;
+}
+.slot-reel {
+  background: linear-gradient(180deg, #ebd9b4 0%, #fffaf0 48%, #e2cba0 100%);
+  border: 2px solid #8a6829;
+  border-radius: 12px;
+  min-height: 76px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 6px;
+  text-align: center;
+  transition: transform 0.14s ease;
+}
+.slot-reel.spinning {
+  animation: slotJitter 0.12s linear infinite;
+}
+@keyframes slotJitter {
+  0%   { transform: translateY(-3px); }
+  50%  { transform: translateY(3px); }
+  100% { transform: translateY(-3px); }
+}
+
+/* --- Mapa de Nuestros Recuerdos (Grimorio / Merodeador) --- */
+.map-parchment {
+  position: relative;
+  background: radial-gradient(circle at 50% 45%, #fbf1da 0%, #e5cf9f 82%, #d4b67c 100%);
+  border: 2px solid #8a6829;
+  border-radius: 18px;
+  height: 230px;
+  overflow: hidden;
+  box-shadow: inset 0 0 28px rgba(92, 64, 48, 0.28);
+}
+.map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background: #7a1b26;
+  border: 2px solid #ecd08b;
+  color: #f6ebd4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.28);
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+.map-pin:hover {
+  transform: translate(-50%, -56%) scale(1.16);
+}
+.map-pin.visited {
+  background: #1a3b2e;
+  border-color: #ecd08b;
+}
+
+/* --- Tarjetas de Logros / Rangos de Caballero Mágico --- */
+.ach-card {
+  border-radius: 12px;
+  border: 1px solid rgba(181, 146, 91, 0.5);
+  background: rgba(235, 217, 180, 0.52);
+  padding: 10px 12px;
+  opacity: 0.72;
+}
+.ach-card.unlocked {
+  opacity: 1;
+  background: #fffaf0;
+  border-color: #c9a152;
+  box-shadow: 0 3px 10px rgba(138, 104, 41, 0.14);
+}
+
+
+/* --- Reparación de la Cuponera Vintage y timbre CANJEADO --- */
+.coupon-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: 100%;
+  background: linear-gradient(155deg, #fbf3df 0%, #f1e1bc 58%, #e5cf9f 100%);
+  border: 2px dashed #9a7432;
+  box-shadow:
+    inset 0 0 0 4px rgba(255, 250, 240, 0.6),
+    inset 0 0 22px rgba(138, 104, 41, 0.14),
+    0 10px 22px rgba(0, 0, 0, 0.32);
+  color: #2c1e16;
+}
+.coupon-card:hover {
+  filter: brightness(1.03);
+}
+
+.stamp-redeemed {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(246, 235, 212, 0.42);
+  pointer-events: none;
+}
+.stamp-redeemed span {
+  display: inline-block;
+  padding: 6px 18px;
+  border: 3px solid #9e1b28;
+  border-radius: 8px;
+  background: rgba(255, 248, 235, 0.78);
+  color: #9e1b28;
+  font-family: "Special Elite", "Courier New", monospace;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transform: rotate(-12deg);
+  box-shadow: inset 0 0 0 1px rgba(158, 27, 40, 0.25);
+  opacity: 0.92;
+}
